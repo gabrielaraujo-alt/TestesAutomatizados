@@ -1,0 +1,8 @@
+base\BaseTest.class
+steps\LoginSteps.class
+pages\LoginPage.class
+steps\BankingSteps.class
+pages\AddCustomerPage.class
+runners\TestRunner.class
+pages\RegisterPage.class
+steps\RegisterSteps.class
